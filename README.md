@@ -16,9 +16,9 @@
 
 </div>
 
-I'm a **Forward Deployed Engineer at [Camunda](https://camunda.com)** in Dublin, working with enterprise customers on Kubernetes, multi-region architecture and the identity layer of Camunda 8 Self-Managed. I'm a core maintainer of Camunda's self-managed [Helm charts](https://github.com/camunda/camunda-platform-helm) (180+ merged PRs), after earlier stops at Portworx and SAP.
+I'm a **Forward Deployed Engineer at [Camunda](https://camunda.com)** in Dublin, working with enterprise customers on Kubernetes, multi-region architecture and the identity layer of Camunda 8 Self-Managed. I'm a core maintainer of Camunda's self-managed [Helm charts](https://github.com/camunda/camunda-platform-helm), after earlier stops at Portworx and SAP.
 
-I write **[OAuth Simplified](https://hamzamasood.dev/series/oauth-simplified)** — OAuth 2.0 and OpenID Connect from first principles — and build small Go tools that make the protocols visible.
+I write **[OAuth Simplified](https://hamzamasood.dev/series/oauth-simplified)**: OAuth 2.0 and OpenID Connect from first principles, and build small Go tools to make it easy to learn the protocol.
 
 ## Featured projects
 
